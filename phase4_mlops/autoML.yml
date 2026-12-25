@@ -1,0 +1,165 @@
+description: null
+tags:
+  _aml_system_automl_mltable_data_json: >-
+    {"Type":"MLTable","TrainData":{"Uri":"azureml://locations/koreacentral/workspaces/39ff36d6-adee-4d2a-8120-e6d26020267c/data/electronics-sales-raw/versions/1","ResolvedUri":null,"AssetId":null},"TestData":null,"ValidData":null}
+  model_explain_run: best_run
+  _aml_system_automl_run_workspace_id: 39ff36d6-adee-4d2a-8120-e6d26020267c
+  _aml_system_azureml.automlComponent: AutoML
+  pipeline_id_000: >-
+    5dfac790c5c209f98a1da2dc1c7fb76f0397324f;c7af0367625be6ac5c2fecbfc72ed444cb7a2111;51ae05309834b29f71340af1008fc94fbd8213f4;ce2643edf3d450b10c86c7d034a9bc952dc282d3;039a99c3d5147edeb525249e2660628be3e8b83f;a3dadd95854bf6116ab454844302b51d417d78b7;1dfdf370ba770047b14bfa59c40920815defcdab;294650ec23bc3d067a4972de7ceb12f6e97260fa;681a59302459aec2cc115ddbc14e1d28f4b3b8df;5bcf69d12307c5f0246b0d33ab19666443595ac9;6f4a466f84f725a47910c1dff062a1bb46df2a21;dea7fdbaedc77258dbfe31dbfed41e768ca38939;c74787cd2f0507b852a1ac70d504d83ac9bdec83;79ebb3b8c385e3190e3dd4c1fa28b74730528045;a72eb56f3d4aadb7b7f0149ba6e5f05657a95ca1;9610149fbcf43017aa810a290e9c04cbe6fa8684;1e38ae92baee19b18f211a8b14c16015d5ee3dc3;a7434e890cabef86b0ce4ae71fb633e1e92b854d;dd46719e1e1ca3df6e6826afb96bf9be8390e6e2;208056285bd1883d5bd7d4e4e996a1c71c4b0033;5dcd9bc8a74634130a855a68c1bf956ce7160f98;ee365d2bc711bc6838929328cc4ff4b890fbc6c3;__AutoML_Ensemble__
+  score_000: >-
+    0.9528922016995794;0.9526827810666467;0.940223415161225;0.9508769796040696;0.9520089004141475;0.9471930111085646;0.9267898039998951;0.9517071793641824;0.9481949513590013;0.9511647862391882;0.9188789229348023;0.9502415778288845;0.9514360641080297;0.9092489752798357;0.9524043166517372;0.9542592151490893;0.951230815005419;0.9502444412457859;0.9529349167521107;0.9227978685129777;0.9512671419821374;0.9532334904963413;0.9542598731598334
+  predicted_cost_000: >-
+    0;0;0.5;0.5;0.5;0.5;0.5;0.5;0.5;0.5;0.5;0.5;0.5;0.5;0.5;0.5;0.5;0.5;0.5;0.5;0.387869650695712;0.07899064653534697;0
+  fit_time_000: >-
+    0.07329766666666666;0.43157300000000004;0.036475;0.034950666666666665;0.016112333333333333;0.07738833333333334;0.4674243333333333;0.074109;0.114774;0.16572866666666666;0.019696;0.8266633333333333;0.12032166666666666;0.12976933333333335;0.6304186666666666;0.07416333333333334;0.45854066666666665;0.7847400000000001;0.06374666666666666;0.2394516666666667;0.43939599999999995;0.06700733333333332;12
+  training_percent_000: >-
+    100;100;100;100;100;100;100;100;100;100;100;100;100;100;100;100;100;100;100;100;100;100;100
+  iteration_000: 0;1;2;3;4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22
+  run_preprocessor_000: >-
+    MaxAbsScaler;MaxAbsScaler;MaxAbsScaler;MaxAbsScaler;StandardScalerWrapper;SparseNormalizer;SparseNormalizer;StandardScalerWrapper;SparseNormalizer;MaxAbsScaler;SparseNormalizer;MaxAbsScaler;StandardScalerWrapper;StandardScalerWrapper;StandardScalerWrapper;MaxAbsScaler;MaxAbsScaler;StandardScalerWrapper;StandardScalerWrapper;MaxAbsScaler;MaxAbsScaler;StandardScalerWrapper;
+  run_algorithm_000: >-
+    LightGBM;XGBoostClassifier;ExtremeRandomTrees;RandomForest;LightGBM;XGBoostClassifier;RandomForest;XGBoostClassifier;XGBoostClassifier;RandomForest;LightGBM;ExtremeRandomTrees;XGBoostClassifier;ExtremeRandomTrees;RandomForest;LightGBM;LogisticRegression;ExtremeRandomTrees;XGBoostClassifier;ExtremeRandomTrees;LogisticRegression;XGBoostClassifier;VotingEnsemble
+  _aml_system_azureml.automl_early_exit_message: >-
+    Experiment timeout reached, hence experiment stopped. Current experiment
+    timeout: 0 hour(s) 15 minute(s)
+  automl_best_child_run_id: globalmart-odd-automl_22
+  model_explain_best_run_child_id: globalmart-odd-automl_22
+properties:
+  num_iterations: '1000'
+  training_type: TrainFull
+  acquisition_function: EI
+  primary_metric: AUC_weighted
+  train_split: '0'
+  acquisition_parameter: '0'
+  num_cross_validation: ''
+  target: cpu-automl-odd
+  AMLSettingsJsonString: >-
+    {"is_subgraph_orchestration":false,"is_automode":true,"path":"./sample_projects/exp-globalmart-odd","subscription_id":"c490c81a-f9d9-4715-a915-8fafe0db599a","resource_group":"rg-bigdata-cw2","workspace_name":"mlw-globalmart-odd","compute_target":"cpu-automl-odd","iterations":1000,"primary_metric":"AUC_weighted","task_type":"classification","IsImageTask":false,"IsTextDNNTask":false,"n_cross_validations":null,"preprocess":true,"is_timeseries":false,"time_column_name":null,"grain_column_names":null,"max_cores_per_iteration":-1,"max_concurrent_iterations":1,"max_nodes":1,"iteration_timeout_minutes":15,"enforce_time_on_windows":false,"experiment_timeout_minutes":15,"exit_score":"NaN","experiment_exit_score":"NaN","whitelist_models":null,"blacklist_models":null,"blacklist_algos":["TensorFlowLinearClassifier","TensorFlowDNN"],"auto_blacklist":false,"blacklist_samples_reached":false,"exclude_nan_labels":false,"verbosity":20,"model_explainability":true,"enable_onnx_compatible_models":false,"enable_feature_sweeping":false,"send_telemetry":true,"enable_early_stopping":true,"early_stopping_n_iters":20,"distributed_dnn_max_node_check":false,"enable_distributed_featurization":true,"enable_distributed_dnn_training":true,"enable_distributed_dnn_training_ort_ds":false,"ensemble_iterations":15,"enable_tf":false,"enable_cache":false,"enable_subsampling":false,"metric_operation":"maximize","enable_streaming":false,"use_incremental_learning_override":false,"force_streaming":false,"enable_dnn":false,"is_gpu_tmp":false,"enable_run_restructure":false,"featurization":{"_blocked_transformers":null,"_column_purposes":{},"_transformer_params":{"Imputer":null},"_dataset_language":null},"vm_priority":"dedicated","label_column_name":"PurchaseIntent","weight_column_name":null,"miro_flight":"default","many_models":false,"many_models_process_count_per_node":0,"automl_many_models_scenario":null,"enable_batch_run":true,"save_mlflow":true,"track_child_runs":true,"test_include_predictions_only":false,"enable_mltable_quick_profile":"True","has_multiple_series":false,"_enable_future_regressors":false,"enable_ensembling":true,"enable_stack_ensembling":false,"ensemble_download_models_timeout_sec":300.0,"stack_meta_learner_train_percentage":0.2,"vm_type":"Standard_DS3_v2","process_count_per_instance":0,"gpu_memory_gb":0.0}
+  DataPrepJsonString: null
+  EnableSubsampling: 'False'
+  runTemplate: AutoML
+  azureml.runsource: automl
+  _aml_internal_automl_best_rai: 'False'
+  ClientType: Mfe
+  _aml_system_scenario_identification: Remote.Parent
+  PlatformVersion: DPV2
+  environment_cpu_name: AzureML-ai-ml-automl
+  environment_cpu_label: '41'
+  environment_gpu_name: AzureML-ai-ml-automl-gpu
+  environment_gpu_label: '41'
+  root_attribution: automl
+  attribution: AutoML
+  Orchestrator: AutoML
+  CancelUri: >-
+    https://koreacentral.api.azureml.ms/jasmine/v1.0/subscriptions/c490c81a-f9d9-4715-a915-8fafe0db599a/resourceGroups/rg-bigdata-cw2/providers/Microsoft.MachineLearningServices/workspaces/mlw-globalmart-odd/experimentids/48a2bbf2-c4b8-4fbf-b29c-b5f9cf11b523/cancel/globalmart-odd-automl
+  mltable_data_json: >-
+    {"Type":"MLTable","TrainData":{"Uri":"azureml://locations/koreacentral/workspaces/39ff36d6-adee-4d2a-8120-e6d26020267c/data/electronics-sales-raw/versions/1","ResolvedUri":"azureml://locations/koreacentral/workspaces/39ff36d6-adee-4d2a-8120-e6d26020267c/data/electronics-sales-raw/versions/1","AssetId":"azureml://locations/koreacentral/workspaces/39ff36d6-adee-4d2a-8120-e6d26020267c/data/electronics-sales-raw/versions/1"},"TestData":null,"ValidData":null}
+  ClientSdkVersion: null
+  snapshotId: 00000000-0000-0000-0000-000000000000
+  SetupRunId: globalmart-odd-automl_setup
+  SetupRunContainerId: dcid.globalmart-odd-automl_setup
+  FeaturizationRunJsonPath: featurizer_container.json
+  FeaturizationRunId: globalmart-odd-automl_featurize
+  ProblemInfoJsonString: >-
+    {"dataset_num_categorical": 0, "is_sparse": true, "subsampling": false,
+    "has_extra_col": true, "dataset_classes": 2, "dataset_features": 37,
+    "dataset_samples": 9000, "single_frequency_class_detected": false}
+  ModelExplainRunId: globalmart-odd-automl_ModelExplain
+  ModelRAIRunId: globalmart-odd-automl_RAI
+displayName: globalmart-odd-automl
+status: Completed
+experimentName: exp-globalmart-odd
+services:
+  Tracking:
+    jobServiceType: Tracking
+    port: null
+    endpoint: >-
+      azureml://koreacentral.api.azureml.ms/mlflow/v1.0/subscriptions/c490c81a-f9d9-4715-a915-8fafe0db599a/resourceGroups/rg-bigdata-cw2/providers/Microsoft.MachineLearningServices/workspaces/mlw-globalmart-odd?
+    status: null
+    errorMessage: null
+    properties: null
+    nodes: null
+  Studio:
+    jobServiceType: Studio
+    port: null
+    endpoint: >-
+      https://ml.azure.com/runs/globalmart-odd-automl?wsid=/subscriptions/c490c81a-f9d9-4715-a915-8fafe0db599a/resourcegroups/rg-bigdata-cw2/workspaces/mlw-globalmart-odd
+    status: null
+    errorMessage: null
+    properties: null
+    nodes: null
+computeId: >-
+  /subscriptions/c490c81a-f9d9-4715-a915-8fafe0db599a/resourceGroups/rg-bigdata-cw2/providers/Microsoft.MachineLearningServices/workspaces/mlw-globalmart-odd/computes/cpu-automl-odd
+isArchived: false
+identity: null
+componentId: null
+notificationSetting: null
+secretsConfiguration: {}
+jobType: AutoML
+resources:
+  instanceCount: 1
+  maxInstanceCount: null
+  instanceType: null
+  locations: null
+  properties:
+    ComputeSpecification:
+      Automatic: false
+  shmSize: 2g
+  dockerArgs: null
+environmentId: null
+environmentVariables: null
+taskDetails:
+  logVerbosity: Info
+  trainingData:
+    description: null
+    uri: >-
+      azureml://locations/koreacentral/workspaces/39ff36d6-adee-4d2a-8120-e6d26020267c/data/electronics-sales-raw/versions/1
+    mode: ReadOnlyMount
+    jobInputType: mltable
+  targetColumnName: PurchaseIntent
+  limitSettings:
+    maxTrials: 1000
+    trialTimeout: PT15M
+    timeout: PT15M
+    maxConcurrentTrials: 1
+    maxNodes: 1
+    maxCoresPerTrial: -1
+    exitScore: null
+    enableEarlyTermination: true
+    sweepTrials: 0
+    sweepConcurrentTrials: 0
+  sweepSettings: null
+  fixedParameters: null
+  searchSpace: null
+  nCrossValidations: null
+  cvSplitColumnNames: null
+  weightColumnName: null
+  validationData: null
+  testData: null
+  validationDataSize: null
+  testDataSize: null
+  featurizationSettings:
+    datasetLanguage: null
+    mode: Custom
+    blockedTransformers: []
+    columnNameAndTypes: {}
+    transformerParams:
+      Imputer: []
+    enableDnnFeaturization: false
+  taskType: Classification
+  primaryMetric: AUCWeighted
+  trainingSettings:
+    enableOnnxCompatibleModels: false
+    stackEnsembleSettings: null
+    enableStackEnsemble: false
+    enableVoteEnsemble: true
+    ensembleModelDownloadTimeout: PT5M
+    enableModelExplainability: true
+    enableDnnTraining: false
+    trainingMode: Auto
+    allowedTrainingAlgorithms: []
+    blockedTrainingAlgorithms: []
+  positiveLabel: null
+outputs: {}
+queueSettings: null

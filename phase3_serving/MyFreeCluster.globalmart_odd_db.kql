@@ -1,0 +1,23 @@
+﻿ElectronicsSales | count
+
+// Query 1 (Aggregation): 95th percentile of ProductPrice & mean CustomerSatisfaction by category
+ElectronicsSales
+| where isnotnull(primary_metric) and isnotnull(secondary_metric)
+| summarize
+    P95_Price_USD = percentile(primary_metric, 95),
+    Mean_Satisfaction_1to5 = avg(secondary_metric),
+    RecordCount = count()
+    by category
+| project category, RecordCount, P95_Price_USD, Mean_Satisfaction_1to5
+| order by P95_Price_USD desc
+
+// Query 2 (Search): Full-word term search on derived summary_context using has_any
+ElectronicsSales
+| where summary_context has_any ("Headphones", "Laptop", "Smartphone", "Sony", "Apple")
+| project product_id, category, primary_metric, secondary_metric, summary_context
+| take 20
+
+// Query 3 (Time Series): Daily volume over the generated event_timestamp
+ElectronicsSales
+| summarize EventCount = count() by bin(event_timestamp, 1d), category
+| order by event_timestamp asc, category asc
