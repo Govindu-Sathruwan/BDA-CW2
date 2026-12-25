@@ -26,4 +26,3 @@ def test_llm_output_schema_and_grounding():
 def test_no_hardcoded_secrets():
     script = Path("phase4_mlops/llm_inference.py").read_text(encoding="utf-8")
     assert "AZURE_OPENAI_API_KEY" in script or "GITHUB_TOKEN" in script
-    
