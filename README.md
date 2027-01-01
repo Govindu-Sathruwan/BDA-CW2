@@ -9,7 +9,7 @@
 | **Terminal Digit ($D_0$)** | `9` |
 | **Allocated Track** | **Track ODD** – Consumer Electronics Sales & Purchase Intention |
 | **Azure Region / Resource Group** | `Korea Central` / `rg-bigdata-cw2` |
-| **Video Demonstration ** | `[INSERT UNLISTED YOUTUBE / PANOPTO / ONEDRIVE LINK HERE]` |
+| **Video Demonstration** | `[INSERT UNLISTED YOUTUBE / PANOPTO / ONEDRIVE LINK HERE]` |
 
 ---
 
@@ -24,7 +24,7 @@ The raw dataset is retained unmodified under `Data/raw/`.
 | **Official Kaggle URL** | https://www.kaggle.com/datasets/rabieelkharoua/consumer-electronics-sales-dataset |
 | **File Name** | `consumer_electronics_sales_data.csv` |
 | **Row Count** | `9,000` observations |
-| **Date Accessed** | `2026-12-15]` |
+| **Date Accessed** | `2026-12-15` |
 | **Stated Licence** | `Attribution 4.0 International` |
 | **Native Columns (9)** | `ProductID`, `ProductCategory`, `ProductBrand`, `ProductPrice`, `CustomerAge`, `CustomerGender`, `PurchaseFrequency`, `CustomerSatisfaction`, `PurchaseIntent` |
 | **Binary Target Label** | `PurchaseIntent` (`0` = no purchase intent, `1` = positive purchase intent) |
