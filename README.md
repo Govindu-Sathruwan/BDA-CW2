@@ -4,7 +4,7 @@
 
 | Field | Detail |
 | :--- | :--- |
-| **Module** | `6DATA006W.1` – Big Data Analytics (Academic Year 2026/2027) |
+| **Module** | `6DATA006W.1` – Big Data Analytics |
 | **Student ID** | `w2052159` |
 | **Terminal Digit ($D_0$)** | `9` |
 | **Allocated Track** | **Track ODD** – Consumer Electronics Sales & Purchase Intention |
