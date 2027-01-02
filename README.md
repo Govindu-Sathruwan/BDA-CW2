@@ -9,7 +9,7 @@
 | **Terminal Digit ($D_0$)** | `9` |
 | **Allocated Track** | **Track ODD** – Consumer Electronics Sales & Purchase Intention |
 | **Azure Region / Resource Group** | `Korea Central` / `rg-bigdata-cw2` |
-| **Video Demonstration** | `[INSERT UNLISTED YOUTUBE / PANOPTO / ONEDRIVE LINK HERE]` |
+| **Video Demonstration** | `https://drive.google.com/file/d/1YjR2UaUyR8TGWDo1hQZzZmI5F5oI-5Yi/view?usp=drive_link` |
 
 ---
 
